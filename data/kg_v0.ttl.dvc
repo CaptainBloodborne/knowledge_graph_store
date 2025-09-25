@@ -1,0 +1,5 @@
+outs:
+- md5: 09e792650f3812d7f39684c0d2b38fd9
+  size: 44684
+  hash: md5
+  path: kg_v0.ttl
